@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Интернет-технологии: путь к Web 3.0 — лонгрид</title>
 <meta name="description" content="Мультимедийный лонгрид о ключевых направлениях развития современных интернет-технологий: Web 3.0, децентрализованные сети, блокчейн, DeFi и токенизация активов.">
+<meta property="og:title" content="Интернет-технологии: путь к Web 3.0">
+<meta property="og:description" content="Лонгрид о Web 3.0, блокчейне, P2P-сетях и токенизации активов.">
+<meta property="og:type" content="article">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,31 +25,24 @@
   --surface-3:     #18243c;
   --border:        rgba(120,160,255,.13);
   --border-strong: rgba(120,160,255,.28);
-
   --text:          #e7edf8;
   --text-dim:      #a8b6cf;
   --muted:         #7a8aa8;
-
   --accent:        #4f8cff;
   --accent-2:      #8b5cf6;
   --accent-3:      #22d3ee;
   --green:         #34d399;
   --amber:         #fbbf24;
-
   --grad-main: linear-gradient(120deg,#4f8cff 0%,#8b5cf6 50%,#22d3ee 100%);
   --grad-soft: linear-gradient(135deg,rgba(79,140,255,.14),rgba(139,92,246,.10));
-
   --radius:    18px;
   --radius-sm: 12px;
   --content:   780px;
   --wide:      1160px;
-
   --font-body:    'Inter', system-ui, -apple-system, sans-serif;
   --font-display: 'Space Grotesk', 'Inter', sans-serif;
-
   --shadow: 0 24px 60px -24px rgba(0,0,0,.75);
 }
-
 *,*::before,*::after{box-sizing:border-box;}
 html{scroll-behavior:smooth;}
 body{
@@ -64,7 +60,6 @@ a{color:var(--accent);text-decoration:none;}
 a:hover{text-decoration:underline;}
 ::selection{background:rgba(139,92,246,.4);color:#fff;}
 
-/* фоновая сетка */
 body::before{
   content:"";
   position:fixed;
@@ -78,9 +73,6 @@ body::before{
   z-index:0;
 }
 
-/* ============================================================
-   ПРОГРЕСС ЧТЕНИЯ
-   ============================================================ */
 #progress{
   position:fixed;top:0;left:0;height:3px;width:0%;
   background:var(--grad-main);
@@ -89,9 +81,6 @@ body::before{
   transition:width .1s linear;
 }
 
-/* ============================================================
-   ШАПКА
-   ============================================================ */
 .topbar{
   position:fixed;top:0;left:0;right:0;z-index:900;
   display:flex;align-items:center;justify-content:space-between;
@@ -116,9 +105,6 @@ body::before{
 .topbar__nav a:hover{color:#fff;text-decoration:none;}
 @media(max-width:820px){.topbar__nav{display:none;}}
 
-/* ============================================================
-   HERO
-   ============================================================ */
 .hero{
   position:relative;
   min-height:100svh;
@@ -127,20 +113,14 @@ body::before{
   overflow:hidden;
   z-index:1;
 }
-.hero__orb{
-  position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;pointer-events:none;
-}
+.hero__orb{position:absolute;border-radius:50%;filter:blur(90px);opacity:.55;pointer-events:none;}
 .hero__orb--1{width:560px;height:560px;background:radial-gradient(circle,#4f8cff,transparent 70%);top:-180px;left:-140px;animation:float1 16s ease-in-out infinite;}
 .hero__orb--2{width:520px;height:520px;background:radial-gradient(circle,#8b5cf6,transparent 70%);bottom:-200px;right:-120px;animation:float2 20s ease-in-out infinite;}
 .hero__orb--3{width:420px;height:420px;background:radial-gradient(circle,#22d3ee,transparent 70%);top:40%;left:55%;opacity:.28;animation:float1 24s ease-in-out infinite reverse;}
 @keyframes float1{0%,100%{transform:translate(0,0) scale(1);}50%{transform:translate(50px,40px) scale(1.12);}}
 @keyframes float2{0%,100%{transform:translate(0,0) scale(1);}50%{transform:translate(-60px,-40px) scale(1.1);}}
 
-.hero__inner{
-  position:relative;z-index:2;
-  max-width:var(--wide);
-  margin:0 auto;width:100%;
-}
+.hero__inner{position:relative;z-index:2;max-width:var(--wide);margin:0 auto;width:100%;}
 .hero__eyebrow{
   display:inline-flex;align-items:center;gap:10px;
   font-size:.74rem;letter-spacing:.18em;text-transform:uppercase;
@@ -161,9 +141,7 @@ body::before{
 .hero h1{
   font-family:var(--font-display);
   font-size:clamp(2.3rem,6vw,4.6rem);
-  line-height:1.06;
-  letter-spacing:-.03em;
-  font-weight:700;
+  line-height:1.06;letter-spacing:-.03em;font-weight:700;
   margin:0 0 28px;
   animation:fadeUp 1s .2s both;
 }
@@ -175,8 +153,7 @@ body::before{
 .hero__lead{
   font-size:clamp(1.02rem,1.7vw,1.28rem);
   color:var(--text-dim);
-  max-width:660px;
-  line-height:1.7;
+  max-width:660px;line-height:1.7;
   margin:0 0 44px;
   animation:fadeUp 1s .35s both;
 }
@@ -184,8 +161,7 @@ body::before{
   display:flex;flex-wrap:wrap;gap:14px 34px;
   font-size:.83rem;color:var(--muted);
   border-top:1px solid var(--border);
-  padding-top:26px;
-  max-width:700px;
+  padding-top:26px;max-width:700px;
   animation:fadeUp 1s .5s both;
 }
 .hero__meta b{display:block;color:var(--text);font-weight:600;font-size:.92rem;margin-bottom:2px;}
@@ -204,13 +180,7 @@ body::before{
 @keyframes scrollLine{0%,100%{opacity:.25;transform:scaleY(.5);transform-origin:top;}50%{opacity:1;transform:scaleY(1);}}
 @keyframes fadeUp{from{opacity:0;transform:translateY(26px);}to{opacity:1;transform:translateY(0);}}
 
-/* ============================================================
-   ОБЩИЕ БЛОКИ
-   ============================================================ */
-.section{
-  position:relative;z-index:1;
-  padding:96px 28px;
-}
+.section{position:relative;z-index:1;padding:96px 28px;}
 .section--tight{padding:70px 28px;}
 .container{max-width:var(--content);margin:0 auto;}
 .container--wide{max-width:var(--wide);margin:0 auto;}
@@ -218,15 +188,12 @@ body::before{
 .section__label{
   display:flex;align-items:center;gap:14px;
   font-size:.72rem;letter-spacing:.2em;text-transform:uppercase;
-  color:var(--accent-3);
-  margin-bottom:18px;
-  font-weight:600;
+  color:var(--accent-3);margin-bottom:18px;font-weight:600;
 }
 .section__label::after{
   content:"";flex:1;height:1px;
   background:linear-gradient(to right,var(--border-strong),transparent);
 }
-
 h2{
   font-family:var(--font-display);
   font-size:clamp(1.8rem,3.6vw,2.85rem);
@@ -237,38 +204,26 @@ h3{
   font-family:var(--font-display);
   font-size:clamp(1.25rem,2.2vw,1.6rem);
   line-height:1.3;letter-spacing:-.01em;font-weight:600;
-  margin:56px 0 18px;
-  color:#fff;
+  margin:56px 0 18px;color:#fff;
 }
-h3 .num{
-  color:var(--accent);
-  font-size:.75em;
-  margin-right:10px;
-  opacity:.85;
-}
+h3 .num{color:var(--accent);font-size:.75em;margin-right:10px;opacity:.85;}
 p{margin:0 0 22px;color:var(--text-dim);}
 p strong,li strong{color:var(--text);font-weight:600;}
 .lead{font-size:1.15rem;color:var(--text);line-height:1.7;}
 
-/* появление при скролле */
 .reveal{opacity:0;transform:translateY(34px);transition:opacity .8s cubic-bezier(.2,.7,.3,1),transform .8s cubic-bezier(.2,.7,.3,1);}
 .reveal.in{opacity:1;transform:none;}
 .reveal.d1{transition-delay:.08s;}
 .reveal.d2{transition-delay:.16s;}
 .reveal.d3{transition-delay:.24s;}
 
-/* ============================================================
-   СОДЕРЖАНИЕ
-   ============================================================ */
 .toc{
-  max-width:var(--wide);
-  margin:0 auto;
+  max-width:var(--wide);margin:0 auto;
   background:var(--grad-soft);
   border:1px solid var(--border);
   border-radius:var(--radius);
   padding:38px clamp(22px,4vw,46px);
-  position:relative;
-  overflow:hidden;
+  position:relative;overflow:hidden;
 }
 .toc::before{
   content:"";position:absolute;inset:0;
@@ -277,125 +232,78 @@ p strong,li strong{color:var(--text);font-weight:600;}
 }
 .toc__head{
   display:flex;align-items:baseline;justify-content:space-between;
-  gap:20px;flex-wrap:wrap;
-  margin-bottom:26px;
+  gap:20px;flex-wrap:wrap;margin-bottom:26px;
 }
-.toc__title{
-  font-family:var(--font-display);font-size:1.15rem;font-weight:600;letter-spacing:.01em;
-}
+.toc__title{font-family:var(--font-display);font-size:1.15rem;font-weight:600;letter-spacing:.01em;}
 .toc__hint{font-size:.78rem;color:var(--muted);}
 .toc__grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
-  gap:12px;
-  position:relative;
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:12px;position:relative;
 }
 .toc__link{
   display:flex;align-items:flex-start;gap:14px;
-  padding:16px 18px;
-  border-radius:var(--radius-sm);
+  padding:16px 18px;border-radius:var(--radius-sm);
   background:rgba(255,255,255,.025);
   border:1px solid var(--border);
-  color:var(--text);
-  transition:all .28s ease;
+  color:var(--text);transition:all .28s ease;
 }
 .toc__link:hover{
   background:rgba(79,140,255,.1);
   border-color:var(--border-strong);
-  transform:translateY(-3px);
-  text-decoration:none;
+  transform:translateY(-3px);text-decoration:none;
 }
-.toc__num{
-  font-family:var(--font-display);
-  font-size:.78rem;font-weight:700;
-  color:var(--accent-3);
-  min-width:22px;
-  padding-top:2px;
-}
+.toc__num{font-family:var(--font-display);font-size:.78rem;font-weight:700;color:var(--accent-3);min-width:22px;padding-top:2px;}
 .toc__text{font-size:.92rem;line-height:1.45;}
 .toc__text small{display:block;color:var(--muted);font-size:.76rem;margin-top:3px;font-weight:400;}
 
-/* ============================================================
-   МЕДИА
-   ============================================================ */
 .figure{
-  margin:44px 0;
-  border-radius:var(--radius);
-  overflow:hidden;
-  border:1px solid var(--border);
-  background:var(--surface);
-  box-shadow:var(--shadow);
+  margin:44px 0;border-radius:var(--radius);
+  overflow:hidden;border:1px solid var(--border);
+  background:var(--surface);box-shadow:var(--shadow);
 }
 .figure img,
 .figure > svg{
-  width:100%;
-  height:clamp(230px,38vw,420px);
-  display:block;
-  background:linear-gradient(135deg,#101a2e,#0a1220);
+  width:100%;height:clamp(230px,38vw,420px);
+  display:block;background:linear-gradient(135deg,#101a2e,#0a1220);
   transition:transform .9s cubic-bezier(.2,.7,.3,1);
 }
 .figure > svg{object-fit:cover;}
 .figure:hover img,
 .figure:hover > svg{transform:scale(1.035);}
 .figure figcaption{
-  padding:16px 22px;
-  font-size:.82rem;
-  color:var(--muted);
-  border-top:1px solid var(--border);
-  line-height:1.6;
+  padding:16px 22px;font-size:.82rem;color:var(--muted);
+  border-top:1px solid var(--border);line-height:1.6;
 }
 .figure figcaption b{color:var(--text-dim);font-weight:500;}
 
-.full-bleed{
-  width:100vw;
-  margin-left:calc(50% - 50vw);
-  margin-right:calc(50% - 50vw);
-}
-.full-bleed .figure{
-  max-width:var(--wide);
-  margin-left:auto;margin-right:auto;
-  border-radius:var(--radius);
-}
+.full-bleed{width:100vw;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);}
+.full-bleed .figure{max-width:var(--wide);margin-left:auto;margin-right:auto;border-radius:var(--radius);}
 
-/* карточка видео */
 .videocard{
-  position:relative;
-  border-radius:var(--radius);
-  overflow:hidden;
-  border:1px solid var(--border);
-  cursor:pointer;
-  display:block;
-  color:#fff;
-  box-shadow:var(--shadow);
-  margin:44px 0;
+  position:relative;border-radius:var(--radius);
+  overflow:hidden;border:1px solid var(--border);
+  cursor:pointer;display:block;color:#fff;
+  box-shadow:var(--shadow);margin:44px 0;
   background:linear-gradient(135deg,#1a2540 0%,#0b111d 100%);
   min-height:clamp(220px,36vw,420px);
 }
 .videocard:hover{text-decoration:none;}
-.videocard > svg{
-  width:100%;
-  height:clamp(220px,36vw,420px);
-  display:block;
-}
+.videocard > svg{width:100%;height:clamp(220px,36vw,420px);display:block;}
 .videocard__overlay{
   position:absolute;inset:0;
   display:flex;flex-direction:column;align-items:center;justify-content:center;
   gap:18px;
   background:linear-gradient(180deg,rgba(7,11,20,.15),rgba(7,11,20,.65));
-  padding:24px;
-  text-align:center;
-  transition:background .4s;
+  padding:24px;text-align:center;transition:background .4s;
 }
 .videocard:hover .videocard__overlay{
   background:linear-gradient(180deg,rgba(7,11,20,.05),rgba(7,11,20,.75));
 }
 .videocard__play{
   width:76px;height:76px;border-radius:50%;
-  background:var(--grad-main);
-  display:grid;place-items:center;
+  background:var(--grad-main);display:grid;place-items:center;
   box-shadow:0 0 0 0 rgba(79,140,255,.55);
-  animation:ripple 2.4s infinite;
-  transition:transform .3s;
+  animation:ripple 2.4s infinite;transition:transform .3s;
 }
 .videocard:hover .videocard__play{transform:scale(1.1);}
 .videocard__play svg{width:26px;height:26px;margin-left:4px;fill:#fff;}
@@ -404,24 +312,18 @@ p strong,li strong{color:var(--text);font-weight:600;}
   70%{box-shadow:0 0 0 26px rgba(79,140,255,0);}
   100%{box-shadow:0 0 0 0 rgba(79,140,255,0);}
 }
-.videocard__title{
-  font-family:var(--font-display);font-size:clamp(1.05rem,2vw,1.35rem);font-weight:600;
-}
+.videocard__title{font-family:var(--font-display);font-size:clamp(1.05rem,2vw,1.35rem);font-weight:600;}
 .videocard__sub{font-size:.82rem;color:var(--text-dim);letter-spacing:.08em;text-transform:uppercase;}
 
-/* аудиоплеер */
 .audiocard{
   display:flex;align-items:center;gap:20px;flex-wrap:wrap;
   background:linear-gradient(135deg,rgba(34,211,238,.09),rgba(139,92,246,.09));
-  border:1px solid var(--border);
-  border-radius:var(--radius);
-  padding:24px 26px;
-  margin:44px 0;
+  border:1px solid var(--border);border-radius:var(--radius);
+  padding:24px 26px;margin:44px 0;
 }
 .audiocard__icon{
   width:58px;height:58px;flex:none;border-radius:50%;
-  background:var(--grad-main);
-  display:grid;place-items:center;
+  background:var(--grad-main);display:grid;place-items:center;
   box-shadow:0 10px 30px -8px rgba(79,140,255,.7);
 }
 .audiocard__icon svg{width:24px;height:24px;fill:#fff;}
@@ -430,22 +332,11 @@ p strong,li strong{color:var(--text);font-weight:600;}
 .audiocard__desc{font-size:.82rem;color:var(--muted);margin-bottom:12px;}
 .audiocard audio{width:100%;height:38px;filter:invert(.92) hue-rotate(180deg);border-radius:100px;}
 
-/* ============================================================
-   СТАТИСТИКА
-   ============================================================ */
-.stats{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
-  gap:16px;
-  margin:46px 0;
-}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:46px 0;}
 .stat{
-  background:var(--surface);
-  border:1px solid var(--border);
-  border-radius:var(--radius);
-  padding:26px 24px;
-  position:relative;
-  overflow:hidden;
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:var(--radius);padding:26px 24px;
+  position:relative;overflow:hidden;
   transition:transform .3s,border-color .3s;
 }
 .stat:hover{transform:translateY(-4px);border-color:var(--border-strong);}
@@ -456,45 +347,28 @@ p strong,li strong{color:var(--text);font-weight:600;}
 .stat__value{
   font-family:var(--font-display);
   font-size:clamp(1.7rem,3.4vw,2.4rem);
-  font-weight:700;line-height:1;
-  letter-spacing:-.03em;
+  font-weight:700;line-height:1;letter-spacing:-.03em;
   background:var(--grad-main);
   -webkit-background-clip:text;background-clip:text;
-  -webkit-text-fill-color:transparent;
-  margin-bottom:10px;
+  -webkit-text-fill-color:transparent;margin-bottom:10px;
 }
 .stat__label{font-size:.84rem;color:var(--text-dim);line-height:1.5;}
 .stat__src{font-size:.7rem;color:var(--muted);margin-top:10px;letter-spacing:.04em;}
 
-/* ============================================================
-   ДИАГРАММА P2P
-   ============================================================ */
 .diagram{
-  background:var(--surface);
-  border:1px solid var(--border);
-  border-radius:var(--radius);
-  padding:32px 24px 24px;
-  margin:46px 0;
-  box-shadow:var(--shadow);
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:var(--radius);padding:32px 24px 24px;
+  margin:46px 0;box-shadow:var(--shadow);
 }
-.diagram__head{
-  display:flex;gap:26px;flex-wrap:wrap;justify-content:center;
-  margin-bottom:8px;
-}
+.diagram__head{display:flex;gap:26px;flex-wrap:wrap;justify-content:center;margin-bottom:8px;}
 .diagram__legend{display:flex;align-items:center;gap:9px;font-size:.8rem;color:var(--text-dim);}
 .dot{width:10px;height:10px;border-radius:50%;flex:none;}
 .dot--blue{background:var(--accent);box-shadow:0 0 10px var(--accent);}
 .dot--violet{background:var(--accent-2);box-shadow:0 0 10px var(--accent-2);}
 .dot--cyan{background:var(--accent-3);box-shadow:0 0 10px var(--accent-3);}
 .diagram svg{width:100%;height:auto;display:block;}
-.diagram__caption{
-  text-align:center;font-size:.8rem;color:var(--muted);
-  margin-top:14px;line-height:1.6;
-}
-.diagram__cols{
-  display:grid;grid-template-columns:1fr 1fr;gap:28px;
-  align-items:start;
-}
+.diagram__caption{text-align:center;font-size:.8rem;color:var(--muted);margin-top:14px;line-height:1.6;}
+.diagram__cols{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start;}
 @media(max-width:720px){.diagram__cols{grid-template-columns:1fr;gap:8px;}}
 .diagram__coltitle{
   text-align:center;font-family:var(--font-display);font-size:.86rem;font-weight:600;
@@ -504,39 +378,22 @@ p strong,li strong{color:var(--text);font-weight:600;}
 .diagram__coltitle.bad{color:#ff8a8a;}
 .diagram__coltitle.good{color:var(--green);}
 
-/* анимация линий */
 .link-line{stroke-dasharray:6 6;animation:dash 1.4s linear infinite;}
 @keyframes dash{to{stroke-dashoffset:-24;}}
 .node-pulse{animation:nodePulse 2.6s ease-in-out infinite;}
 @keyframes nodePulse{0%,100%{r:var(--r1);opacity:1;}50%{r:var(--r2);opacity:.72;}}
 
-/* ============================================================
-   ГРАФИК
-   ============================================================ */
 .chart{
-  background:var(--surface);
-  border:1px solid var(--border);
-  border-radius:var(--radius);
-  padding:34px 30px;
-  margin:46px 0;
-  box-shadow:var(--shadow);
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:var(--radius);padding:34px 30px;
+  margin:46px 0;box-shadow:var(--shadow);
 }
-.chart__title{
-  font-family:var(--font-display);font-weight:600;font-size:1.02rem;
-  margin-bottom:6px;
-}
+.chart__title{font-family:var(--font-display);font-weight:600;font-size:1.02rem;margin-bottom:6px;}
 .chart__sub{font-size:.8rem;color:var(--muted);margin-bottom:30px;}
 .bars{display:flex;flex-direction:column;gap:22px;}
 .bar__row{display:flex;align-items:center;gap:16px;}
-.bar__year{
-  font-family:var(--font-display);font-size:.86rem;font-weight:600;
-  color:var(--text-dim);width:52px;flex:none;
-}
-.bar__track{
-  flex:1;height:38px;border-radius:8px;
-  background:rgba(255,255,255,.04);
-  overflow:hidden;position:relative;
-}
+.bar__year{font-family:var(--font-display);font-size:.86rem;font-weight:600;color:var(--text-dim);width:52px;flex:none;}
+.bar__track{flex:1;height:38px;border-radius:8px;background:rgba(255,255,255,.04);overflow:hidden;position:relative;}
 .bar__fill{
   height:100%;width:0;border-radius:8px;
   background:var(--grad-main);
@@ -552,7 +409,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
   font-size:.78rem;color:var(--muted);
 }
 
-/* кольцевой индикатор */
 .ring-wrap{
   display:flex;align-items:center;gap:32px;flex-wrap:wrap;
   background:var(--surface);border:1px solid var(--border);
@@ -570,49 +426,28 @@ p strong,li strong{color:var(--text);font-weight:600;}
 .ring__text h4{font-family:var(--font-display);font-size:1.02rem;margin:0 0 8px;font-weight:600;}
 .ring__text p{font-size:.88rem;margin:0;color:var(--text-dim);}
 
-/* ============================================================
-   КАРТОЧКИ DeFi
-   ============================================================ */
-.cards{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
-  gap:16px;
-  margin:40px 0;
-}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:40px 0;}
 .card{
-  background:var(--surface);
-  border:1px solid var(--border);
-  border-radius:var(--radius);
-  padding:26px 24px;
+  background:var(--surface);border:1px solid var(--border);
+  border-radius:var(--radius);padding:26px 24px;
   transition:transform .3s,border-color .3s,background .3s;
   position:relative;overflow:hidden;
 }
-.card:hover{
-  transform:translateY(-5px);
-  border-color:var(--border-strong);
-  background:var(--surface-2);
-}
+.card:hover{transform:translateY(-5px);border-color:var(--border-strong);background:var(--surface-2);}
 .card__icon{
   width:44px;height:44px;border-radius:12px;
   display:grid;place-items:center;
-  background:rgba(79,140,255,.14);
-  margin-bottom:18px;
-  font-size:1.2rem;
+  background:rgba(79,140,255,.14);margin-bottom:18px;font-size:1.2rem;
 }
 .card__title{font-family:var(--font-display);font-weight:600;font-size:.98rem;margin-bottom:8px;}
 .card__text{font-size:.86rem;color:var(--text-dim);line-height:1.6;margin:0;}
 
-/* ============================================================
-   ТАЙМЛАЙН / КЕЙСЫ
-   ============================================================ */
 .cases{margin:44px 0;display:flex;flex-direction:column;gap:18px;}
 .case{
   display:grid;grid-template-columns:auto 1fr;gap:20px;
-  background:var(--surface);
-  border:1px solid var(--border);
+  background:var(--surface);border:1px solid var(--border);
   border-left:3px solid var(--accent-2);
-  border-radius:var(--radius-sm);
-  padding:24px 26px;
+  border-radius:var(--radius-sm);padding:24px 26px;
   transition:transform .3s,border-color .3s;
 }
 .case:hover{transform:translateX(6px);border-left-color:var(--accent-3);}
@@ -627,12 +462,8 @@ p strong,li strong{color:var(--text);font-weight:600;}
 .case__text{font-size:.87rem;color:var(--text-dim);margin:0;line-height:1.65;}
 .case__text a{font-size:.8rem;display:inline-block;margin-top:6px;}
 
-/* ============================================================
-   ЦИТАТА
-   ============================================================ */
 .quote{
-  margin:52px 0;
-  padding:34px 36px;
+  margin:52px 0;padding:34px 36px;
   border-left:3px solid var(--accent);
   background:linear-gradient(90deg,rgba(79,140,255,.09),transparent 80%);
   border-radius:0 var(--radius) var(--radius) 0;
@@ -641,14 +472,10 @@ p strong,li strong{color:var(--text);font-weight:600;}
 .quote p{
   font-family:var(--font-display);
   font-size:clamp(1.05rem,2vw,1.3rem);
-  line-height:1.55;
-  color:#fff;margin:0 0 14px;font-weight:500;
+  line-height:1.55;color:#fff;margin:0 0 14px;font-weight:500;
 }
 .quote cite{font-size:.82rem;color:var(--muted);font-style:normal;}
 
-/* ============================================================
-   ВЫВОДЫ
-   ============================================================ */
 .conclusion{
   position:relative;z-index:1;
   background:linear-gradient(160deg,#0b1322,#0a0f1b 60%);
@@ -656,25 +483,20 @@ p strong,li strong{color:var(--text);font-weight:600;}
   border-bottom:1px solid var(--border);
 }
 .conclusion__list{
-  counter-reset:c;
-  list-style:none;
-  padding:0;margin:34px 0 0;
+  counter-reset:c;list-style:none;padding:0;margin:34px 0 0;
   display:flex;flex-direction:column;gap:16px;
 }
 .conclusion__list li{
-  counter-increment:c;
-  position:relative;
+  counter-increment:c;position:relative;
   padding:22px 26px 22px 74px;
-  background:var(--surface);
-  border:1px solid var(--border);
+  background:var(--surface);border:1px solid var(--border);
   border-radius:var(--radius-sm);
   font-size:.95rem;color:var(--text-dim);line-height:1.65;
   transition:border-color .3s,transform .3s;
 }
 .conclusion__list li:hover{border-color:var(--border-strong);transform:translateX(5px);}
 .conclusion__list li::before{
-  content:counter(c);
-  position:absolute;left:24px;top:20px;
+  content:counter(c);position:absolute;left:24px;top:20px;
   width:32px;height:32px;border-radius:9px;
   display:grid;place-items:center;
   background:var(--grad-main);
@@ -682,29 +504,18 @@ p strong,li strong{color:var(--text);font-weight:600;}
 }
 .conclusion__list li strong{color:#fff;}
 
-/* ============================================================
-   ИСТОЧНИКИ
-   ============================================================ */
-.sources{
-  list-style:none;padding:0;margin:34px 0 0;
-  counter-reset:s;
-  display:flex;flex-direction:column;gap:10px;
-}
+.sources{list-style:none;padding:0;margin:34px 0 0;counter-reset:s;display:flex;flex-direction:column;gap:10px;}
 .sources li{
-  counter-increment:s;
-  display:grid;grid-template-columns:auto 1fr;gap:16px;
-  padding:16px 20px;
-  background:var(--surface);
+  counter-increment:s;display:grid;grid-template-columns:auto 1fr;gap:16px;
+  padding:16px 20px;background:var(--surface);
   border:1px solid var(--border);
   border-radius:var(--radius-sm);
-  font-size:.87rem;line-height:1.6;
-  color:var(--text-dim);
+  font-size:.87rem;line-height:1.6;color:var(--text-dim);
   transition:border-color .3s,background .3s;
 }
 .sources li:hover{border-color:var(--border-strong);background:var(--surface-2);}
 .sources li::before{
-  content:counter(s);
-  font-family:var(--font-display);font-weight:700;font-size:.78rem;
+  content:counter(s);font-family:var(--font-display);font-weight:700;font-size:.78rem;
   color:var(--accent-3);padding-top:2px;min-width:18px;
 }
 .sources a{word-break:break-word;}
@@ -718,34 +529,19 @@ p strong,li strong{color:var(--text);font-weight:600;}
 .chips{display:flex;flex-wrap:wrap;gap:10px;}
 .chip{
   display:inline-flex;align-items:center;gap:9px;
-  padding:11px 18px;
-  border-radius:100px;
+  padding:11px 18px;border-radius:100px;
   background:rgba(255,255,255,.035);
   border:1px solid var(--border);
-  font-size:.83rem;color:var(--text-dim);
-  transition:all .25s;
+  font-size:.83rem;color:var(--text-dim);transition:all .25s;
 }
 .chip:hover{
-  background:rgba(79,140,255,.13);
-  border-color:var(--border-strong);
-  color:#fff;text-decoration:none;
-  transform:translateY(-2px);
+  background:rgba(79,140,255,.13);border-color:var(--border-strong);
+  color:#fff;text-decoration:none;transform:translateY(-2px);
 }
 .chip::before{content:"↗";font-size:.75rem;color:var(--accent);}
 
-/* ============================================================
-   ПОДВАЛ
-   ============================================================ */
-.footer{
-  padding:60px 28px 48px;
-  border-top:1px solid var(--border);
-  position:relative;z-index:1;
-}
-.footer__inner{
-  max-width:var(--wide);margin:0 auto;
-  display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;
-  align-items:flex-start;
-}
+.footer{padding:60px 28px 48px;border-top:1px solid var(--border);position:relative;z-index:1;}
+.footer__inner{max-width:var(--wide);margin:0 auto;display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-start;}
 .footer__title{font-family:var(--font-display);font-weight:600;font-size:.95rem;margin-bottom:8px;}
 .footer__meta{font-size:.82rem;color:var(--muted);line-height:1.8;}
 .footer__meta b{color:var(--text-dim);font-weight:500;}
@@ -753,14 +549,10 @@ p strong,li strong{color:var(--text);font-weight:600;}
   display:inline-flex;align-items:center;gap:10px;
   font-size:.82rem;color:var(--text-dim);
   padding:12px 20px;border-radius:100px;
-  border:1px solid var(--border);
-  transition:all .25s;
+  border:1px solid var(--border);transition:all .25s;
 }
 .footer__top:hover{border-color:var(--border-strong);color:#fff;text-decoration:none;background:rgba(79,140,255,.08);}
 
-/* ============================================================
-   КНОПКА "НАВЕРХ"
-   ============================================================ */
 #toTop{
   position:fixed;right:26px;bottom:26px;z-index:800;
   width:50px;height:50px;border-radius:50%;
@@ -774,9 +566,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
 #toTop:hover{background:var(--accent);border-color:var(--accent);transform:translateY(-4px);}
 #toTop svg{width:18px;height:18px;fill:currentColor;}
 
-/* ============================================================
-   АДАПТИВ
-   ============================================================ */
 @media(max-width:640px){
   body{font-size:16px;}
   .section{padding:64px 20px;}
@@ -786,13 +575,12 @@ p strong,li strong{color:var(--text);font-weight:600;}
   .chart{padding:26px 20px;}
   .bar__fill{font-size:.72rem;padding-right:9px;}
   .case{grid-template-columns:1fr;gap:12px;}
-  .conclusion__list li{padding:20px 20px 20px 20px;}
+  .conclusion__list li{padding:20px;}
   .conclusion__list li::before{position:static;margin-bottom:12px;}
   .sources li{grid-template-columns:1fr;}
   .sources li::before{display:none;}
 }
 
-/* reduced motion */
 @media (prefers-reduced-motion: reduce){
   *{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important;}
   html{scroll-behavior:auto;}
@@ -801,10 +589,8 @@ p strong,li strong{color:var(--text);font-weight:600;}
 </head>
 <body>
 
-<!-- ПРОГРЕСС -->
 <div id="progress"></div>
 
-<!-- ШАПКА -->
 <header class="topbar" id="topbar">
   <div class="topbar__brand">Web 3.0 <span>· лонгрид</span></div>
   <nav class="topbar__nav">
@@ -816,7 +602,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
   </nav>
 </header>
 
-<!-- ===================== HERO ===================== -->
 <section class="hero">
   <div class="hero__orb hero__orb--1"></div>
   <div class="hero__orb hero__orb--2"></div>
@@ -847,7 +632,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
   <div class="hero__scroll">Листайте</div>
 </section>
 
-<!-- ===================== СОДЕРЖАНИЕ ===================== -->
 <section class="section section--tight" id="toc">
   <div class="toc reveal">
     <div class="toc__head">
@@ -883,7 +667,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
   </div>
 </section>
 
-<!-- ===================== ВВЕДЕНИЕ ===================== -->
 <section class="section" id="intro">
   <div class="container">
     <div class="section__label reveal">Раздел 1</div>
@@ -933,7 +716,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
       для обеспечения прозрачности цепочек поставок.
     </p>
 
-    <!-- ===== РИС. 1 ===== -->
     <div class="figure reveal">
       <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Цифровая экономика как инфраструктура">
         <defs>
@@ -952,8 +734,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
         </defs>
         <rect width="1600" height="900" fill="url(#f1-bg)"/>
         <circle cx="800" cy="450" r="620" fill="url(#f1-glow)"/>
-
-        <!-- Глобус -->
         <g transform="translate(800 450)">
           <circle r="170" fill="url(#f1-globe)" opacity="0.12"/>
           <circle r="170" fill="none" stroke="#4f8cff" stroke-width="2.5" opacity="0.9"/>
@@ -963,8 +743,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
           <ellipse rx="115" ry="170" fill="none" stroke="#4f8cff" stroke-width="1.5" opacity="0.55"/>
           <line x1="-170" y1="0" x2="170" y2="0" stroke="#4f8cff" stroke-width="1.5" opacity="0.55"/>
         </g>
-
-        <!-- Линии сети к узлам -->
         <g stroke="#22d3ee" stroke-width="2" opacity="0.6">
           <line x1="800" y1="450" x2="380" y2="220"/>
           <line x1="800" y1="450" x2="1220" y2="220"/>
@@ -973,8 +751,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
           <line x1="800" y1="450" x2="220" y2="450"/>
           <line x1="800" y1="450" x2="1380" y2="450"/>
         </g>
-
-        <!-- Узлы -->
         <g fill="#22d3ee">
           <circle cx="380" cy="220" r="16"/>
           <circle cx="1220" cy="220" r="16"/>
@@ -983,18 +759,14 @@ p strong,li strong{color:var(--text);font-weight:600;}
           <circle cx="220" cy="450" r="16"/>
           <circle cx="1380" cy="450" r="16"/>
         </g>
-
-        <!-- Промышленность -->
         <g transform="translate(380 220)" fill="#4f8cff" stroke="#4f8cff" stroke-width="2">
           <rect x="-40" y="-10" width="80" height="42" fill="none"/>
           <path d="M -40 -10 L -20 -32 L -20 -10 L 0 -32 L 0 -10 L 20 -32 L 20 -10 L 40 -32 L 40 32 L -40 32 Z" fill="none"/>
         </g>
-        <!-- Финансы -->
         <g transform="translate(1220 220)">
           <circle r="34" fill="none" stroke="#fbbf24" stroke-width="3"/>
           <text x="0" y="12" text-anchor="middle" fill="#fbbf24" font-family="Space Grotesk, Arial" font-size="36" font-weight="700">₽</text>
         </g>
-        <!-- Связь -->
         <g transform="translate(380 680)" stroke="#22d3ee" stroke-width="3" fill="none">
           <circle r="10"/>
           <path d="M -26 -14 A 28 28 0 0 1 -26 14" opacity="0.85"/>
@@ -1002,21 +774,18 @@ p strong,li strong{color:var(--text);font-weight:600;}
           <path d="M -44 -22 A 48 48 0 0 1 -44 22" opacity="0.55"/>
           <path d="M 44 -22 A 48 48 0 0 0 44 22" opacity="0.55"/>
         </g>
-        <!-- Город -->
         <g transform="translate(1220 680)" fill="none" stroke="#8b5cf6" stroke-width="2.5">
           <rect x="-44" y="-30" width="22" height="60"/>
           <rect x="-18" y="-42" width="22" height="72"/>
           <rect x="8" y="-20" width="22" height="50"/>
           <rect x="34" y="-50" width="14" height="80"/>
         </g>
-        <!-- Логистика -->
         <g transform="translate(220 450)" fill="none" stroke="#34d399" stroke-width="3">
           <path d="M -30 -30 A 42 42 0 0 1 30 -30"/>
           <path d="M -30 30 A 42 42 0 0 0 30 30"/>
           <path d="M 30 -30 L 22 -20 M 30 -30 L 20 -38"/>
           <path d="M -30 30 L -22 20 M -30 30 L -20 38"/>
         </g>
-        <!-- Пользователь -->
         <g transform="translate(1380 450)" fill="none" stroke="#4f8cff" stroke-width="2.5">
           <circle cy="-14" r="16"/>
           <path d="M -30 32 C -30 6 30 6 30 32"/>
@@ -1057,7 +826,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
   </div>
 </section>
 
-<!-- ===================== WEB 3.0 ===================== -->
 <section class="section" id="web3" style="background:var(--bg-soft);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
   <div class="container">
     <div class="section__label reveal">Раздел 2</div>
@@ -1108,7 +876,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
       <cite>— Из материалов исследования IEEE, 2025</cite>
     </div>
 
-    <!-- ===== ВИДЕОКАРТОЧКА (SVG-фон) ===== -->
     <div class="videocard reveal" onclick="window.open('https://www.youtube.com/results?search_query=web+3.0+explained+blockchain','_blank')">
       <svg viewBox="0 0 1600 700" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Web 3.0 — видеообзор">
         <defs>
@@ -1123,7 +890,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
         </defs>
         <rect width="1600" height="700" fill="url(#v1-bg)"/>
         <circle cx="800" cy="350" r="500" fill="url(#v1-glow)"/>
-
         <g stroke="#4f8cff" stroke-width="1.5" opacity="0.4" fill="none">
           <circle cx="800" cy="350" r="200"/>
           <circle cx="800" cy="350" r="320"/>
@@ -1132,7 +898,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
           <line x1="660" y1="210" x2="940" y2="490"/>
           <line x1="660" y1="490" x2="940" y2="210"/>
         </g>
-
         <g fill="#8b5cf6" opacity="0.85">
           <rect x="340" y="260" width="40" height="40" rx="6" transform="rotate(-15 360 280)"/>
           <rect x="1180" y="380" width="46" height="46" rx="6" transform="rotate(20 1203 403)"/>
@@ -1145,7 +910,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
           <circle cx="1250" cy="200" r="7"/>
           <circle cx="350" cy="540" r="7"/>
         </g>
-
         <text x="800" y="360" text-anchor="middle" fill="#ffffff" font-family="Space Grotesk, Arial" font-size="88" font-weight="700" letter-spacing="-2">Web 3.0</text>
         <text x="800" y="410" text-anchor="middle" fill="#a8b6cf" font-family="Inter, Arial" font-size="24" letter-spacing="6">BLOCKCHAIN · P2P · DeFi</text>
       </svg>
@@ -1171,7 +935,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
   </div>
 </section>
 
-<!-- ===================== СЕТИ ===================== -->
 <section class="section" id="networks">
   <div class="container">
     <div class="section__label reveal">Раздел 3</div>
@@ -1210,11 +973,9 @@ p strong,li strong{color:var(--text);font-weight:600;}
             <line x1="150" y1="130" x2="240" y2="50"  stroke="#4f8cff" stroke-width="1.5" opacity=".45"/>
             <line x1="150" y1="130" x2="60"  y2="210" stroke="#4f8cff" stroke-width="1.5" opacity=".45"/>
             <line x1="150" y1="130" x2="240" y2="210" stroke="#4f8cff" stroke-width="1.5" opacity=".45"/>
-
             <circle cx="150" cy="130" r="26" fill="#8b5cf6" opacity=".9"/>
             <circle cx="150" cy="130" r="36" fill="none" stroke="#8b5cf6" stroke-width="1" opacity=".4" class="node-pulse" style="--r1:36;--r2:44;"/>
             <text x="150" y="135" text-anchor="middle" fill="#fff" font-size="10" font-family="Inter">СЕРВЕР</text>
-
             <circle cx="60"  cy="50"  r="15" fill="#4f8cff" opacity=".85"/>
             <circle cx="240" cy="50"  r="15" fill="#4f8cff" opacity=".85"/>
             <circle cx="60"  cy="210" r="15" fill="#4f8cff" opacity=".85"/>
@@ -1238,7 +999,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
               <line x1="240" y1="205" x2="150" y2="205"/>
               <line x1="60"  y1="205" x2="150" y2="205"/>
             </g>
-
             <circle cx="150" cy="55"  r="17" fill="#4f8cff"/>
             <circle cx="240" cy="105" r="17" fill="#4f8cff"/>
             <circle cx="60"  cy="105" r="17" fill="#4f8cff"/>
@@ -1272,7 +1032,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
       </div>
     </div>
 
-    <!-- ===== РИС. 3 ===== -->
     <div class="figure reveal">
       <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Централизованные дата-центры и DePIN">
         <defs>
@@ -1282,14 +1041,9 @@ p strong,li strong{color:var(--text);font-weight:600;}
           </linearGradient>
         </defs>
         <rect width="1600" height="900" fill="url(#f3-bg)"/>
-
         <line x1="800" y1="80" x2="800" y2="820" stroke="#3a4161" stroke-width="2" stroke-dasharray="8 10" opacity="0.6"/>
-
-        <!-- ЛЕВАЯ ЧАСТЬ -->
         <text x="400" y="120" text-anchor="middle" fill="#ff8a8a" font-family="Space Grotesk, Arial" font-size="30" font-weight="600" letter-spacing="2">ЦЕНТРАЛИЗОВАННО</text>
-
         <g transform="translate(400 450)">
-          <!-- Стойка 1 -->
           <g transform="translate(-160 -180)">
             <rect width="100" height="360" rx="8" fill="#1a2540" stroke="#8b5cf6" stroke-width="2"/>
             <rect x="10" y="10" width="80" height="40" rx="3" fill="#0e1524" stroke="#8b5cf6" opacity="0.6"/>
@@ -1299,17 +1053,8 @@ p strong,li strong{color:var(--text);font-weight:600;}
             <rect x="10" y="210" width="80" height="40" rx="3" fill="#0e1524" stroke="#8b5cf6" opacity="0.6"/>
             <rect x="10" y="260" width="80" height="40" rx="3" fill="#0e1524" stroke="#8b5cf6" opacity="0.6"/>
             <rect x="10" y="310" width="80" height="40" rx="3" fill="#0e1524" stroke="#8b5cf6" opacity="0.6"/>
-            <g fill="#34d399">
-              <circle cx="20" cy="30" r="3"/>
-              <circle cx="20" cy="80" r="3"/>
-              <circle cx="20" cy="130" r="3"/>
-              <circle cx="20" cy="180" r="3"/>
-              <circle cx="20" cy="230" r="3"/>
-              <circle cx="20" cy="280" r="3"/>
-              <circle cx="20" cy="330" r="3"/>
-            </g>
+            <g fill="#34d399"><circle cx="20" cy="30" r="3"/><circle cx="20" cy="80" r="3"/><circle cx="20" cy="130" r="3"/><circle cx="20" cy="180" r="3"/><circle cx="20" cy="230" r="3"/><circle cx="20" cy="280" r="3"/><circle cx="20" cy="330" r="3"/></g>
           </g>
-          <!-- Стойка 2 -->
           <g transform="translate(-50 -180)">
             <rect width="100" height="360" rx="8" fill="#1a2540" stroke="#8b5cf6" stroke-width="2"/>
             <rect x="10" y="10" width="80" height="40" rx="3" fill="#0e1524" stroke="#8b5cf6" opacity="0.6"/>
@@ -1319,17 +1064,8 @@ p strong,li strong{color:var(--text);font-weight:600;}
             <rect x="10" y="210" width="80" height="40" rx="3" fill="#0e1524" stroke="#8b5cf6" opacity="0.6"/>
             <rect x="10" y="260" width="80" height="40" rx="3" fill="#0e1524" stroke="#8b5cf6" opacity="0.6"/>
             <rect x="10" y="310" width="80" height="40" rx="3" fill="#0e1524" stroke="#8b5cf6" opacity="0.6"/>
-            <g fill="#34d399">
-              <circle cx="20" cy="30" r="3"/>
-              <circle cx="20" cy="80" r="3"/>
-              <circle cx="20" cy="130" r="3"/>
-              <circle cx="20" cy="180" r="3"/>
-              <circle cx="20" cy="230" r="3"/>
-              <circle cx="20" cy="280" r="3"/>
-              <circle cx="20" cy="330" r="3"/>
-            </g>
+            <g fill="#34d399"><circle cx="20" cy="30" r="3"/><circle cx="20" cy="80" r="3"/><circle cx="20" cy="130" r="3"/><circle cx="20" cy="180" r="3"/><circle cx="20" cy="230" r="3"/><circle cx="20" cy="280" r="3"/><circle cx="20" cy="330" r="3"/></g>
           </g>
-          <!-- Стойка 3 -->
           <g transform="translate(60 -180)">
             <rect width="100" height="360" rx="8" fill="#1a2540" stroke="#8b5cf6" stroke-width="2"/>
             <rect x="10" y="10" width="80" height="40" rx="3" fill="#0e1524" stroke="#8b5cf6" opacity="0.6"/>
@@ -1339,21 +1075,11 @@ p strong,li strong{color:var(--text);font-weight:600;}
             <rect x="10" y="210" width="80" height="40" rx="3" fill="#0e1524" stroke="#8b5cf6" opacity="0.6"/>
             <rect x="10" y="260" width="80" height="40" rx="3" fill="#0e1524" stroke="#8b5cf6" opacity="0.6"/>
             <rect x="10" y="310" width="80" height="40" rx="3" fill="#0e1524" stroke="#8b5cf6" opacity="0.6"/>
-            <g fill="#34d399">
-              <circle cx="20" cy="30" r="3"/>
-              <circle cx="20" cy="80" r="3"/>
-              <circle cx="20" cy="130" r="3"/>
-              <circle cx="20" cy="180" r="3"/>
-              <circle cx="20" cy="230" r="3"/>
-              <circle cx="20" cy="280" r="3"/>
-              <circle cx="20" cy="330" r="3"/>
-            </g>
+            <g fill="#34d399"><circle cx="20" cy="30" r="3"/><circle cx="20" cy="80" r="3"/><circle cx="20" cy="130" r="3"/><circle cx="20" cy="180" r="3"/><circle cx="20" cy="230" r="3"/><circle cx="20" cy="280" r="3"/><circle cx="20" cy="330" r="3"/></g>
           </g>
         </g>
 
-        <!-- ПРАВАЯ ЧАСТЬ -->
         <text x="1200" y="120" text-anchor="middle" fill="#34d399" font-family="Space Grotesk, Arial" font-size="30" font-weight="600" letter-spacing="2">ДЕЦЕНТРАЛИЗОВАНО</text>
-
         <g transform="translate(1200 450)">
           <g stroke="#22d3ee" stroke-width="2" opacity="0.6" stroke-dasharray="5 5">
             <line x1="-200" y1="-140" x2="0" y2="-180"/>
@@ -1367,7 +1093,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
             <line x1="-200" y1="-140" x2="-160" y2="80"/>
             <line x1="140" y1="-100" x2="40" y2="160"/>
           </g>
-
           <g>
             <circle cx="-200" cy="-140" r="34" fill="#4f8cff"/>
             <circle cx="0" cy="-180" r="28" fill="#22d3ee"/>
@@ -1377,7 +1102,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
             <circle cx="-160" cy="80" r="30" fill="#8b5cf6"/>
             <circle cx="40" cy="160" r="36" fill="#4f8cff"/>
           </g>
-
           <g fill="#ffffff" opacity="0.9">
             <circle cx="-200" cy="-140" r="10" fill="none" stroke="#fff" stroke-width="3"/>
             <rect x="-14" y="-190" width="28" height="20" rx="2" fill="none" stroke="#fff" stroke-width="3" transform="translate(14 190)"/>
@@ -1439,7 +1163,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
   </div>
 </section>
 
-<!-- ===================== ФИНАНСЫ ===================== -->
 <section class="section" id="finance" style="background:var(--bg-soft);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
   <div class="container">
     <div class="section__label reveal">Раздел 4</div>
@@ -1482,7 +1205,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
       </div>
     </div>
 
-    <!-- ===== РИС. 4 ===== -->
     <div class="figure reveal">
       <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="DeFi-протоколы: обмен, кредитование, графики">
         <defs>
@@ -1496,7 +1218,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
           </linearGradient>
         </defs>
         <rect width="1600" height="900" fill="url(#f4-bg)"/>
-
         <g stroke="#4f8cff" stroke-width="1" opacity="0.08">
           <line x1="0" y1="200" x2="1600" y2="200"/>
           <line x1="0" y1="350" x2="1600" y2="350"/>
@@ -1504,12 +1225,9 @@ p strong,li strong{color:var(--text);font-weight:600;}
           <line x1="0" y1="650" x2="1600" y2="650"/>
           <line x1="0" y1="800" x2="1600" y2="800"/>
         </g>
-
-        <g transform="translate(0 0)">
-          <path d="M 200 700 L 400 620 L 600 660 L 800 500 L 1000 540 L 1200 380 L 1400 280 L 1400 700 L 200 700 Z"
-                fill="url(#f4-area)"/>
-          <path d="M 200 700 L 400 620 L 600 660 L 800 500 L 1000 540 L 1200 380 L 1400 280"
-                fill="none" stroke="#22d3ee" stroke-width="4" stroke-linejoin="round"/>
+        <g>
+          <path d="M 200 700 L 400 620 L 600 660 L 800 500 L 1000 540 L 1200 380 L 1400 280 L 1400 700 L 200 700 Z" fill="url(#f4-area)"/>
+          <path d="M 200 700 L 400 620 L 600 660 L 800 500 L 1000 540 L 1200 380 L 1400 280" fill="none" stroke="#22d3ee" stroke-width="4" stroke-linejoin="round"/>
           <g fill="#22d3ee">
             <circle cx="200" cy="700" r="7"/>
             <circle cx="400" cy="620" r="7"/>
@@ -1520,7 +1238,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
             <circle cx="1400" cy="280" r="9"/>
           </g>
         </g>
-
         <g transform="translate(300 220)">
           <circle r="90" fill="#1a2540" stroke="#8b5cf6" stroke-width="3"/>
           <g fill="none" stroke="#8b5cf6" stroke-width="6" stroke-linecap="round">
@@ -1531,7 +1248,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
           </g>
           <text x="0" y="14" text-anchor="middle" fill="#ffffff" font-family="Space Grotesk, Arial" font-size="28" font-weight="700">DEX</text>
         </g>
-
         <g transform="translate(1300 220)">
           <circle r="90" fill="#1a2540" stroke="#fbbf24" stroke-width="3"/>
           <g transform="translate(-30 -30)" stroke="#fbbf24" stroke-width="5" fill="none">
@@ -1540,7 +1256,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
           </g>
           <circle cx="0" cy="44" r="5" fill="#fbbf24"/>
         </g>
-
         <g opacity="0.9">
           <g transform="translate(350 800)">
             <ellipse cx="0" cy="20" rx="60" ry="20" fill="#8b5cf6"/>
@@ -1681,7 +1396,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
   </div>
 </section>
 
-<!-- ===================== ЗАКЛЮЧЕНИЕ ===================== -->
 <section class="section conclusion" id="conclusion">
   <div class="container">
     <div class="section__label reveal">Раздел 5</div>
@@ -1729,7 +1443,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
       которого невозможно представить будущее финансовой системы.
     </p>
 
-    <!-- ===== РИС. 5 ===== -->
     <div class="figure reveal">
       <svg viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Блокчейн и финансовые рынки">
         <defs>
@@ -1801,7 +1514,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
               <rect x="-60" y="42" width="80" height="6" rx="3"/>
             </g>
           </g>
-
           <g stroke="#22d3ee" stroke-width="3" fill="none" opacity="0.9">
             <path d="M -440 -110 L -380 -110 L -380 110 L -440 110"/>
             <path d="M -170 -110 L -110 -110 L -110 110 L -170 110"/>
@@ -1817,9 +1529,8 @@ p strong,li strong{color:var(--text);font-weight:600;}
           <text x="0" y="6" text-anchor="middle" fill="#0e2419" font-family="Space Grotesk, Arial" font-size="30" font-weight="700">₿</text>
         </g>
 
-        <g transform="translate(0 0)" opacity="0.85">
-          <path d="M 200 850 L 500 800 L 800 830 L 1100 720 L 1400 620"
-                fill="none" stroke="#22d3ee" stroke-width="4" stroke-linejoin="round"/>
+        <g opacity="0.85">
+          <path d="M 200 850 L 500 800 L 800 830 L 1100 720 L 1400 620" fill="none" stroke="#22d3ee" stroke-width="4" stroke-linejoin="round"/>
           <g fill="#22d3ee">
             <circle cx="200" cy="850" r="7"/>
             <circle cx="500" cy="800" r="7"/>
@@ -1838,7 +1549,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
   </div>
 </section>
 
-<!-- ===================== ИСТОЧНИКИ ===================== -->
 <section class="section" id="sources">
   <div class="container">
     <div class="section__label reveal">Раздел 6</div>
@@ -1851,91 +1561,59 @@ p strong,li strong{color:var(--text);font-weight:600;}
 
     <ol class="sources reveal">
       <li>IPFS — A Critical Review on Progression towards Web3 // IEEE. 2025.
-        <a href="https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IPFS+Critical+Review+Web3"
-           target="_blank" rel="noopener">Поиск по IEEE Xplore</a></li>
-
+        <a href="https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=IPFS+Critical+Review+Web3" target="_blank" rel="noopener">Поиск по IEEE Xplore</a></li>
       <li>A Blockchain-Based Architecture of Web3.0: A Comprehensive Decentralized Model With Relay Nodes, Unique IDs and P2P // IEEE. 2025.
-        <a href="https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=Blockchain+Based+Architecture+Web3.0+Relay+Nodes"
-           target="_blank" rel="noopener">Поиск по IEEE Xplore</a></li>
-
+        <a href="https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=Blockchain+Based+Architecture+Web3.0+Relay+Nodes" target="_blank" rel="noopener">Поиск по IEEE Xplore</a></li>
       <li>Intain Markets, FIS Launch Digital Liquidity Gateway on Avalanche for 2,000 US Banks // Coinspeaker. 11.11.2025.
-        <a href="https://www.google.com/search?q=site%3Acoinspeaker.com+Intain+FIS+Avalanche+2000+banks"
-           target="_blank" rel="noopener">Найти на Coinspeaker</a></li>
-
+        <a href="https://www.google.com/search?q=site%3Acoinspeaker.com+Intain+FIS+Avalanche+2000+banks" target="_blank" rel="noopener">Найти на Coinspeaker</a></li>
       <li>Sberbank teste des produits DeFi à mesure que l'appétit des clients pour la crypto augmente // Gate News. 16.12.2025.
-        <a href="https://www.google.com/search?q=Sberbank+DeFi+produits+teste+clients+crypto"
-           target="_blank" rel="noopener">Найти материал</a></li>
-
+        <a href="https://www.google.com/search?q=Sberbank+DeFi+produits+teste+clients+crypto" target="_blank" rel="noopener">Найти материал</a></li>
       <li>Что такое децентрализованные финансы (DeFi) и как они работают? // Incrypted. 08.11.2024.
-        <a href="https://incrypted.com/ru/chto-takoe-defi/"
-           target="_blank" rel="noopener">incrypted.com/ru/chto-takoe-defi</a></li>
-
+        <a href="https://incrypted.com/ru/chto-takoe-defi/" target="_blank" rel="noopener">incrypted.com/ru/chto-takoe-defi</a></li>
       <li>AIOZ Network CEO Erman Tjiputra on the People-Powered DePIN Future of Web3 Infrastructure // Yahoo Tech. 03.11.2025.
-        <a href="https://www.google.com/search?q=AIOZ+Network+Erman+Tjiputra+DePIN+Yahoo+Tech"
-           target="_blank" rel="noopener">Найти на Yahoo Tech</a></li>
-
+        <a href="https://www.google.com/search?q=AIOZ+Network+Erman+Tjiputra+DePIN+Yahoo+Tech" target="_blank" rel="noopener">Найти на Yahoo Tech</a></li>
       <li>Swift's blockchain-based shared ledger progresses to MVP implementation // Swift. 30.03.2026.
-        <a href="https://www.swift.com/news-events/press-releases"
-           target="_blank" rel="noopener">swift.com → пресс-релизы</a></li>
-
+        <a href="https://www.swift.com/news-events/press-releases" target="_blank" rel="noopener">swift.com → пресс-релизы</a></li>
       <li>Революционный держите шаг // Ведомости. 02.06.2025.
-        <a href="https://www.vedomosti.ru/search?query=%D1%80%D0%B5%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%D1%82%D0%B5+%D1%88%D0%B0%D0%B3"
-           target="_blank" rel="noopener">Поиск на vedomosti.ru</a></li>
-
+        <a href="https://www.vedomosti.ru/search?query=%D1%80%D0%B5%D0%B2%D0%BE%D0%BB%D1%8E%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9+%D0%B4%D0%B5%D1%80%D0%B6%D0%B8%D1%82%D0%B5+%D1%88%D0%B0%D0%B3" target="_blank" rel="noopener">Поиск на vedomosti.ru</a></li>
       <li>Digitalisasi Dorong Perubahan Besar di Dunia Industri Global // RRI.co.id. 21.10.2025.
-        <a href="https://www.google.com/search?q=site%3Arri.co.id+Digitalisasi+Dorong+Perubahan+Besar+Industri+Global"
-           target="_blank" rel="noopener">Найти на rri.co.id</a></li>
-
+        <a href="https://www.google.com/search?q=site%3Arri.co.id+Digitalisasi+Dorong+Perubahan+Besar+Industri+Global" target="_blank" rel="noopener">Найти на rri.co.id</a></li>
       <li>Депозитарные банки используют токенизацию // Plusworld.ru. 02.11.2025.
-        <a href="https://plusworld.ru/?s=%D1%82%D0%BE%D0%BA%D0%B5%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F"
-           target="_blank" rel="noopener">Поиск по токенизации → plusworld.ru</a></li>
+        <a href="https://plusworld.ru/?s=%D1%82%D0%BE%D0%BA%D0%B5%D0%BD%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F" target="_blank" rel="noopener">Поиск по токенизации → plusworld.ru</a></li>
     </ol>
 
     <div class="linkgroup reveal">
       <h4>Исследования по теме</h4>
       <div class="chips">
-        <a class="chip" href="https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=Web3+blockchain"
-           target="_blank" rel="noopener">IEEE Xplore — Web3 &amp; блокчейн</a>
-        <a class="chip" href="https://arxiv.org/list/cs.CR/recent"
-           target="_blank" rel="noopener">arXiv — Cryptography &amp; Security</a>
-        <a class="chip" href="https://ethereum.org/ru/developers/docs/"
-           target="_blank" rel="noopener">Ethereum Docs — архитектура</a>
-        <a class="chip" href="https://research.aimultiple.com/depin/"
-           target="_blank" rel="noopener">AI Multiple — DePIN research</a>
+        <a class="chip" href="https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=Web3+blockchain" target="_blank" rel="noopener">IEEE Xplore — Web3 &amp; блокчейн</a>
+        <a class="chip" href="https://arxiv.org/list/cs.CR/recent" target="_blank" rel="noopener">arXiv — Cryptography &amp; Security</a>
+        <a class="chip" href="https://ethereum.org/ru/developers/docs/" target="_blank" rel="noopener">Ethereum Docs — архитектура</a>
+        <a class="chip" href="https://research.aimultiple.com/depin/" target="_blank" rel="noopener">AI Multiple — DePIN research</a>
       </div>
     </div>
 
     <div class="linkgroup reveal">
       <h4>Экспертные статьи</h4>
       <div class="chips">
-        <a class="chip" href="https://a16zcrypto.com/posts/"
-           target="_blank" rel="noopener">a16z crypto — блог</a>
-        <a class="chip" href="https://blog.ethereum.org/"
-           target="_blank" rel="noopener">Ethereum Foundation Blog</a>
-        <a class="chip" href="https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights"
-           target="_blank" rel="noopener">McKinsey Digital</a>
-        <a class="chip" href="https://incrypted.com/ru/chto-takoe-defi/"
-           target="_blank" rel="noopener">Incrypted — DeFi</a>
+        <a class="chip" href="https://a16zcrypto.com/posts/" target="_blank" rel="noopener">a16z crypto — блог</a>
+        <a class="chip" href="https://blog.ethereum.org/" target="_blank" rel="noopener">Ethereum Foundation Blog</a>
+        <a class="chip" href="https://www.mckinsey.com/capabilities/mckinsey-digital/our-insights" target="_blank" rel="noopener">McKinsey Digital</a>
+        <a class="chip" href="https://incrypted.com/ru/chto-takoe-defi/" target="_blank" rel="noopener">Incrypted — DeFi</a>
       </div>
     </div>
 
     <div class="linkgroup reveal">
       <h4>Практические кейсы</h4>
       <div class="chips">
-        <a class="chip" href="https://docs.uniswap.org/"
-           target="_blank" rel="noopener">Uniswap — документация DEX</a>
-        <a class="chip" href="https://aave.com/docs"
-           target="_blank" rel="noopener">Aave — протокол кредитования</a>
-        <a class="chip" href="https://www.swift.com/our-solutions/interfaces-and-integration/swift-shared-ledger"
-           target="_blank" rel="noopener">SWIFT Shared Ledger</a>
-        <a class="chip" href="https://docs.ipfs.tech/"
-           target="_blank" rel="noopener">IPFS — документация</a>
+        <a class="chip" href="https://docs.uniswap.org/" target="_blank" rel="noopener">Uniswap — документация DEX</a>
+        <a class="chip" href="https://aave.com/docs" target="_blank" rel="noopener">Aave — протокол кредитования</a>
+        <a class="chip" href="https://www.swift.com/our-solutions/interfaces-and-integration/swift-shared-ledger" target="_blank" rel="noopener">SWIFT Shared Ledger</a>
+        <a class="chip" href="https://docs.ipfs.tech/" target="_blank" rel="noopener">IPFS — документация</a>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ===================== ПОДВАЛ ===================== -->
 <footer class="footer">
   <div class="footer__inner">
     <div>
@@ -1951,7 +1629,6 @@ p strong,li strong{color:var(--text);font-weight:600;}
   </div>
 </footer>
 
-<!-- КНОПКА НАВЕРХ -->
 <button id="toTop" aria-label="Наверх">
   <svg viewBox="0 0 24 24"><path d="M12 4l8 8h-5v8h-6v-8H4z"/></svg>
 </button>
